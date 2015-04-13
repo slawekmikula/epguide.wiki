@@ -3,10 +3,10 @@
 Aplikacja pobiera dane z dowolnego źródła programu telewizyjnego. Obecnie obsługuje pobieranie z stron www.teleman.pl, tv.gazeta.pl. Wyjściem jest prosty format tekstowy lub format XMLTV.
 
 ## Do pobrania ##
-  * 1.9.3 (EGG) - http://epguide.googlecode.com/hg/dist/epguide-1.9.3-py2.7.egg
-  * 1.9.3 (TGZ) - http://epguide.googlecode.com/hg/dist/epguide-1.9.3.tar.gz
+  * 1.9.3 - https://github.com/slawekmikula/epguide/releases/tag/1.9.3
 
 ## Wiadomości ##
+  * **2015/04/13** Przeniesienie projektu na GitHub
   * **2015/03/09** Wydanie wersji 1.9.3 Poprawka listowania kanałów teleman, poprawki kodowania utf8 dla formatu txt. Dzięki Łukasz !
   * **2014/12/06** Wydanie wersji 1.9.2 Poprawka w parsowaniu opcji --quiet w tv\_grab\_pl\_epguide
   * **2014/10/18** wydanie wersji 1.9.1 Zawiera możliwość określenia listy kanałów z wersji 1.9.0 dla interfejsu tv\_grab\_pl
